@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Weekly Update 1",
+    "date": "2025-11-29",
+    "content": "This is the first weekly news item. All updates are read-only."
+  },
+  {
+    "title": "Weekly Update 2",
+    "date": "2025-11-22",
+    "content": "This is the second weekly news item. Content is displayed in the inbox."
+  },
+  {
+    "title": "Weekly Update 3",
+    "date": "2025-11-15",
+    "content": "Third weekly news update for testing purposes."
+  }
+]

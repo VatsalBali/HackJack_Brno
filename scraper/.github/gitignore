@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs
+scraper.log
+
+# Database files
+*.db
+
+# VS Code settings
+.vscode/
+
+# Environment files
+.env
+
+# GitHub Actions folders (optional if you want to track)
+# .github/
+
+# OS files
+.DS_Store
+Thumbs.db

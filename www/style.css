@@ -1,0 +1,79 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    padding: 15px;
+    background: #f4f4f4; /* slightly lighter gray for cleaner look */
+    margin: 0;
+}
+
+/* Header styling (optional, add a title) */
+header {
+    background: #1e88e5;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+/* News card styling */
+.news-card {
+    background: white;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+/* When loaded, show animation */
+.news-card.loaded {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* News title */
+.news-card .title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* News date */
+.news-card .date {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+/* News content */
+.news-card .content {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Floating refresh button */
+#refresh-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #1e88e5;
+    color: white;
+    border: none;
+    padding: 16px;
+    font-size: 18px;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#refresh-btn:hover {
+    background: #1565c0;
+}

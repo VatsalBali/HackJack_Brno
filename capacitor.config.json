@@ -1,0 +1,6 @@
+{
+  "appId": "com.tesi.app",
+  "appName": "TESI",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
